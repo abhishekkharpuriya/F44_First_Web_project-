@@ -1,0 +1,680 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.main-cont {
+  width: 100%;
+  /* height: 300vh; */
+  background-color: rgb(15, 23, 42);
+}
+
+/* navigation bar start here  */
+
+.navbar {
+  width: 100%;
+  background-color: rgb(15, 23, 42);
+  position: fixed;
+  top: 0;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+}
+.navbar:hover {
+  background-color: rgb(26, 25, 27);
+  color: rgba(208, 162, 129);
+}
+
+.ul-nav {
+  list-style: none;
+  display: flex;
+  padding: 2px;
+}
+.items {
+  font-size: 13px;
+  padding: 3px;
+  margin: 3px;
+  /* background-color: rgba(205, 157, 109); */
+}
+.a-text {
+  text-decoration: none;
+  color: rgb(248, 250, 252);
+}
+.a-text:hover {
+  color: wheat;
+}
+/* .nav-logo {
+  display: none;
+  padding: 2px;
+  background-color: brown;
+} */
+.sec1 {
+  width: 100%;
+  /* height: 100%; */
+  background-image: url(image/banner\ img\ 3.jpg);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 52px;
+  padding: 25px;
+}
+.sec1-text {
+  width: 95%;
+  padding: 10px;
+  font-size: small;
+  border: 1px solid rgba(245, 245, 245, 0.192);
+  background-color: rgba(15, 23, 42, 0.767);
+  text-align: center;
+  border-radius: 15px;
+  color: rgb(148, 163, 184);
+}
+.sec1-hed {
+  font-family: Avanta Garde;
+  color: rgb(106, 128, 158);
+}
+.sec1-button {
+  width: 100px;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  background-color: rgb(92, 85, 230);
+  /* background: transparent; */
+  color: whitesmoke;
+  margin-bottom: 5pxs;
+}
+.sec1-button:hover {
+  border: none;
+  font-size: 13px;
+  padding: 8px;
+  box-shadow: 1px 6px 28px -6px rgba(113, 56, 235, 0.65);
+  background-color: rgb(68, 60, 226);
+}
+.sec2 {
+  width: 100%;
+  padding: 15px;
+  text-align: center;
+  background-color: rgb(15, 23, 42);
+  color: whitesmoke;
+}
+.para1 {
+  font-size: 12px;
+  color: rgb(148, 163, 184);
+}
+.para2 {
+  font-size: 8px;
+  font-family: Bahnschrift;
+}
+.sec3 {
+  width: 100%;
+  /* height: 100%; */
+}
+.sec3-box2 {
+  width: 100%;
+  /* height: 40%; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.s3-para-box2 {
+  width: 100%;
+  padding: 5px;
+  background-color: rgb(20, 27, 52);
+}
+.sec3-heding2 {
+  color: rgb(99, 102, 241);
+}
+.sec3-box2-img2 {
+  /* padding: 5px; */
+}
+.sec3-para2 {
+  font-family: Bahnschrift;
+  font-size: small;
+  color: rgb(148, 163, 184);
+}
+.sec3-box1 {
+  width: 100%;
+  /* height: 40%; */
+  color: rgba(17, 17, 17);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.s3-para-box1 {
+  width: 100%;
+  padding: 5px;
+  background-color: rgb(30, 41, 59);
+}
+.sec3-heding1 {
+  color: rgb(99, 102, 241);
+}
+.sec3-box2-img1 {
+  /* padding: 5px; */
+}
+.sec3-para1 {
+  font-family: Bahnschrift;
+  font-size: small;
+  color: rgb(148, 163, 184);
+}
+.sec4 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  font-family: "Bahnschrift";
+  background-color: rgb(15, 23, 42);
+  line-height: 25px;
+  padding: 15px;
+}
+.card {
+  padding: 5px;
+  margin: 5px;
+  border-radius: 25px;
+  background-color: rgb(30, 41, 59);
+  overflow: hidden;
+}
+.sec4ing {
+  border-radius: 20px;
+}
+.sec4-b-box {
+  text-align: center;
+}
+.sec4-btn {
+  width: 40%;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 20px;
+  font-family: "Bahnschrift";
+  background-color: rgba(66, 27, 9, 0.616);
+  color: rgba(210, 161, 128);
+}
+.sec4-pric {
+  padding-left: 15px;
+  color: rgb(148, 163, 184);
+}
+.price {
+  font-size: 13px;
+}
+.sec4-ul-style {
+  padding-left: 15px;
+  list-style: none;
+  color: rgb(148, 163, 184);
+}
+.sec4-hed {
+  padding-left: 15px;
+  font-size: 21px;
+  padding-top: 10px;
+  color: whitesmoke;
+}
+.sec4-b-box {
+  display: flex;
+  justify-content: space-evenly;
+}
+.sec4-btn1 {
+  border: none;
+  width: 130px;
+  padding: 10px;
+  border: none;
+  border-radius: 13px;
+  background-color: rgb(92, 85, 230);
+  /* background: transparent; */
+  color: whitesmoke;
+  margin-bottom: 10px;
+}
+.sec4-btn2 {
+  border: none;
+  width: 130px;
+  padding: 10px;
+  border: none;
+  border-radius: 13px;
+  background-color: rgb(92, 85, 230);
+  /* background: transparent; */
+  color: whitesmoke;
+  margin-bottom: 10px;
+}
+.sec5 {
+  width: 100%;
+  background-color: rgb(30, 41, 59);
+}
+.sec5-mid {
+  width: 100%;
+  /* height: 15%; */
+  background-color: rgb(30, 41, 59);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  font-family: "Bahnschrift";
+  font-size: large;
+}
+.sec5-mid-box1 {
+  /* width: 90px;
+  height: 60px; */
+  padding: 5px;
+  background-color: rgb(30, 41, 59);
+  color: whitesmoke;
+}
+
+.sec5-mid-box2 {
+  /* width: 90px;
+  height: 60px; */
+  padding: 5px;
+  background-color: rgb(30, 41, 59);
+  color: whitesmoke;
+}
+.sec5-mid-box3 {
+  /* width: 90px;
+  height: 60px; */
+  padding: 5px;
+  background-color: rgb(30, 41, 59);
+  color: whitesmoke;
+}
+.sec5-mid-box4 {
+  /* width: 90px;
+  height: 60px; */
+  padding: 5px;
+  background-color: rgb(30, 41, 59);
+  color: whitesmoke;
+}
+
+/* footer star here */
+
+.f-main {
+  background-color: rgb(8, 11, 18);
+  color: rgb(148, 163, 184);
+  padding: 10px;
+}
+.f-box1 {
+  padding: 20px;
+  text-align: start;
+  background-color: rgb(8, 11, 18);
+  font-family: "Bahnschrift";
+}
+.f-icon {
+  width: 25px;
+}
+.f-box2 {
+  text-align: start;
+  padding: 20px;
+  background-color: rgb(8, 11, 18);
+  font-family: "Bahnschrift";
+}
+.f-links {
+  text-align: start;
+}
+.f-ul-link {
+  list-style: none;
+}
+.f-ul-link-item {
+  padding: 5px;
+  margin: 5px;
+}
+.Privacy-link {
+  color: rgb(148, 163, 184);
+  text-decoration: none;
+  text-align: start;
+}
+.f-box3 {
+  padding: 20px;
+  text-align: start;
+  background-color: rgb(8, 11, 18);
+  font-family: "Bahnschrift";
+}
+.f-sub-eb {
+  text-align: start;
+  margin-top: 10px;
+}
+.f-sub-e {
+  padding: 5px;
+  width: 45%;
+}
+.f-sub-b {
+  padding: 5px;
+  width: 45%;
+}
+@media (min-width: 768px) {
+  .navbar {
+    padding: 15px;
+  }
+  .navbar:hover {
+  }
+  .items {
+    font-size: 25px;
+    padding: 10px;
+    /* margin: 10px; */
+  }
+  .a-text {
+    text-decoration: none;
+    /* color:  rgb(117, 90, 63); */
+  }
+  .a-text:hover {
+    text-decoration: underline;
+    /* color: rgb(12, 12, 12); */
+  }
+  .main-content {
+    margin-top: 102px;
+  }
+  .sec1 {
+    width: 100%;
+    height: 49%;
+  }
+  .sec1-text {
+    width: 85%;
+    height: 75%;
+    margin: 80px;
+    font-size: 25px;
+  }
+  .sec1-button {
+    font-size: 25px;
+    width: 170px;
+    padding: 15px;
+    border-radius: 20px;
+  }
+  .sec1-button:hover {
+    font-size: 23px;
+    padding: 13px;
+  }
+  .sec2 {
+    width: 100%;
+    padding: 15px;
+    font-size: 25px;
+  }
+  .para1 {
+    font-size: 22px;
+  }
+  /* .sec3 {
+  width: 100%;
+  display: flex;
+} */
+  .sec3-box2 {
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(20, 27, 52);
+  }
+  .sec3-box1 {
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(30, 41, 59);
+  }
+  .sec3-box2-image {
+    width: 400px;
+  }
+  .sec3-box2-image2 {
+    width: 360px;
+  }
+  .sec3-heding2 {
+    font-size: 30px;
+    font-family: Bahnschrift;
+  }
+  .sec3-para2 {
+    font-family: Bahnschrift;
+    font-size: 25px;
+  }
+  .sec3-para1 {
+    font-family: Bahnschrift;
+    font-size: 25px;
+  }
+  .sec3-heding1 {
+    font-size: 30px;
+    font-family: Bahnschrift;
+  }
+  .s3-para-box1 {
+    /* background-color: rgba(205, 157, 109);
+  color: black; */
+  }
+  .s3-para-box2 {
+    /* background-color: rgba(205, 157, 109);
+  color: black; */
+  }
+
+  .sec4 {
+  }
+
+  .card {
+    width: 45%;
+  }
+  .sec4-hed {
+    font-size: 26px;
+  }
+  .sec4-ul-style {
+    font-size: 23px;
+  }
+  .sec4-pric {
+    font-size: 23px;
+  }
+  .sec4-btn {
+    padding: 20px;
+    margin: 10px;
+    border-radius: 20px;
+    font-size: 22px;
+  }
+
+  .sec5 {
+  }
+
+  .sec5-icon {
+    width: 120px;
+  }
+  .sec5-heding {
+    font-size: 25px;
+    text-align: center;
+  }
+
+  /* footer start here */
+
+  .f-main {
+    font-size: 24px;
+  }
+  .f-web-icon {
+    width: 130px;
+  }
+  .f-icon {
+    width: 45px;
+    padding-top: 5px;
+  }
+  .Privacy-link:hover {
+    text-decoration: underline;
+  }
+  .ffb {
+    padding: 15px;
+    font-size: 20px;
+  }
+}
+@media (min-width: 1024px) {
+  /* .navbar {
+    height: 12%;
+
+    padding: 5px;
+  }
+  .navbar:hover {
+    background-color: rgb(9, 13, 24);
+  }
+  .items {
+    font-size: 25px;
+    margin: 4px;
+  }
+  .a-text:hover {
+    color: rgb(99, 102, 241);
+  } */
+
+  .navbar {
+    height: 12%;
+    padding: 5px;
+  }
+  .navbar:hover {
+    background-color: rgb(9, 13, 24);
+  }
+  .ul-nav {
+    padding: 10px;
+  }
+  .items {
+    font-size: 22px;
+    padding: 5px;
+    margin: 0;
+  }
+  .a-text {
+    margin: 5px;
+  }
+  .a-text:hover {
+    color: rgb(99, 102, 241);
+  }
+
+  .main-content {
+    margin-top: 71px;
+  }
+  .sec1 {
+    width: 100%;
+    /* height: 90%; */
+    background-size: cover;
+  }
+  .sec1-text {
+    /* padding-top: 20px;
+  padding-bottom: 20px; */
+
+    padding: 25px;
+    width: 85%;
+    /* height: 75%; */
+    margin: 80px;
+    font-size: 25px;
+    text-align: center;
+    align-content: center;
+  }
+  .sec1-button {
+    margin-top: 50px;
+    margin-bottom: 30px;
+    font-size: 23px;
+    width: 170px;
+    padding: 13px;
+    border-radius: 20px;
+  }
+  .sec1-hed {
+    font-size: 55px;
+    font-family: Bahnschrift;
+  }
+
+  /* sec2 start here */
+
+  .sec2hed {
+    margin-top: 35px;
+    font-size: 50px;
+  }
+  .para1 {
+    font-size: 27px;
+  }
+  /* sec2 start here */
+
+  .sec3-box2-image {
+    width: 500px;
+  }
+  .sec3-box2-image2 {
+    width: 500px;
+  }
+  .sec3-heding2 {
+    font-size: 45px;
+    font-family: Bahnschrift;
+  }
+  .sec3-para2 {
+    font-family: Bahnschrift;
+    font-size: 30px;
+  }
+  .sec3-para1 {
+    font-family: Bahnschrift;
+    font-size: 30px;
+  }
+  .sec3-heding1 {
+    font-size: 45px;
+    font-family: Bahnschrift;
+  }
+  .s3-para-box1 {
+  }
+  .s3-para-box2 {
+  }
+
+  /* sec4 start here */
+  .sec4ing {
+    width: 250px;
+  }
+  .card {
+    width: 22%;
+    display: flex;
+    justify-content: space-around;
+  }
+  .card:hover {
+    background-color: rgba(12, 12, 12, 0.623);
+  }
+  .sec4ing {
+    width: 280px;
+  }
+  .sec4-hed {
+    font-size: 21px;
+  }
+  .sec4-pric {
+    font-size: 17px;
+  }
+  .sec4-ul-style {
+    font-size: 17px;
+  }
+  .sec4-btn {
+    font-size: 15px;
+    border-radius: 5px;
+    padding: 12px;
+    margin: 5px;
+    border-radius: 20px;
+  }
+
+  /* sec5 start here */
+  .sec5 {
+    padding: 15px;
+  }
+  .sec5-icon {
+    width: 70px;
+  }
+  .sec5-heding {
+    font-size: 20px;
+  }
+
+  /* footer start here */
+
+  .f-main {
+    display: flex;
+    justify-content: space-between;
+  }
+  .f-box1 {
+    width: 30%;
+    font-size: 16px;
+  }
+  .f-web-icon {
+    width: 75px;
+  }
+  .f-icon {
+    width: 30px;
+  }
+  .f-box2 {
+    font-size: 16px;
+  }
+  .f-box3 {
+    font-size: 16px;
+  }
+  .f-sub-eb {
+    display: flex;
+    flex-direction: column;
+  }
+  .f-sub-e {
+    font-size: 15px;
+    padding: 5px;
+    width: 65%;
+  }
+  .f-sub-b {
+    font-size: 15px;
+    padding: 5px;
+    width: 65%;
+  }
+}

@@ -1,0 +1,398 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* navigation bar start here  */
+
+.body {
+  width: 100%;
+  height: 300vh;
+}
+.navbar {
+  width: 100%;
+  height: 10%;
+  background-color: rgb(15, 23, 42);
+  position: fixed;
+  top: 0;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+}
+.navbar:hover {
+  background-color: rgb(26, 25, 27);
+  color: rgba(208, 162, 129);
+}
+
+.ul-nav {
+  list-style: none;
+  display: flex;
+  padding: 2px;
+}
+.items {
+  font-size: 13px;
+  padding: 3px;
+  margin: 3px;
+  /* background-color: rgba(205, 157, 109); */
+}
+.a-text {
+  text-decoration: none;
+  color: rgb(248, 250, 252);
+}
+.a-text:hover {
+  color: wheat;
+}
+
+/* main content start here */
+
+.main-content {
+  width: 100%;
+  background-color: rgb(15, 23, 42);
+  margin-top: 15.2%;
+  padding: 35px;
+
+  /* justify-content: center;
+  align-items: center;
+  align-content: center; */
+}
+.sec1-text {
+  width: 100%;
+  font-family: sans-serif;
+  text-align: center;
+  padding: 35px;
+  /* background-color: yellowgreen; */
+}
+
+.sec1-heading {
+  color: rgb(99, 102, 241);
+  padding-top: 5px;
+  font-size: 30px;
+}
+.sec1-para {
+  color: rgb(148, 163, 184);
+  font-size: 14px;
+}
+
+.sec2 {
+  width: 100%;
+  /* display: flex;
+  justify-content: center;
+  flex-wrap: wrap; */
+  font-family: "Bahnschrift";
+  background-color: rgb(30, 41, 59);
+  border-radius: 25px;
+  padding: 35px;
+  margin-bottom: 55px;
+}
+.form {
+  border-radius: 25px;
+  background-color: rgb(30, 41, 59);
+  display: flex;
+  flex-direction: column;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+.sec2-heading {
+  font-size: 21px;
+  color: whitesmoke;
+}
+.name-e-msg {
+  color: rgb(148, 163, 184);
+}
+.bg-color {
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  background-color: rgb(15, 23, 42);
+}
+
+.btn-submit {
+  font-size: 15px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 22px;
+  color: whitesmoke;
+  background-color: transparent;
+  background-color: rgb(99, 102, 241);
+  border: none;
+  box-shadow: 0px 1px 34px 0px rgba(99, 102, 241, 0.35);
+}
+.sec3 {
+  width: 100%;
+  /* display: flex;
+  justify-content: center;
+  flex-wrap: wrap; */
+  font-family: "Bahnschrift";
+  background-color: rgb(30, 41, 59);
+  border-radius: 25px;
+  padding: 35px;
+}
+.se3space {
+  margin-bottom: 45px;
+}
+.sec3-heading {
+  padding: 5px;
+  font-size: 21px;
+  color: whitesmoke;
+}
+.sec3-para {
+  font-size: 14px;
+  color: rgb(148, 163, 184);
+}
+
+/* footer star here */
+
+.f-main {
+  background-color: rgb(8, 11, 18);
+  color: rgb(148, 163, 184);
+  padding: 10px;
+}
+.f-box1 {
+  padding: 20px;
+  text-align: start;
+  background-color: rgb(8, 11, 18);
+  font-family: "Bahnschrift";
+}
+.f-icon {
+  width: 25px;
+}
+.f-box2 {
+  text-align: start;
+  padding: 20px;
+  background-color: rgb(8, 11, 18);
+  font-family: "Bahnschrift";
+}
+.f-links {
+  text-align: start;
+}
+.f-ul-link {
+  list-style: none;
+}
+.f-ul-link-item {
+  padding: 5px;
+  margin: 5px;
+}
+.Privacy-link {
+  color: rgb(148, 163, 184);
+  text-decoration: none;
+  text-align: start;
+}
+.f-box3 {
+  padding: 20px;
+  text-align: start;
+  background-color: rgb(8, 11, 18);
+  font-family: "Bahnschrift";
+}
+.f-sub-eb {
+  text-align: start;
+  margin-top: 10px;
+}
+.f-sub-e {
+  padding: 5px;
+  width: 45%;
+}
+.f-sub-b {
+  padding: 5px;
+  width: 45%;
+}
+@media (min-width: 768px) {
+  .navbar {
+    padding: 15px;
+  }
+  .items {
+    font-size: 25px;
+    padding: 10px;
+  }
+  .a-text {
+    text-decoration: none;
+    /* color:  rgb(117, 90, 63); */
+  }
+  .a-text:hover {
+    text-decoration: underline;
+    color: wheat;
+  }
+
+  /* main content start here */
+
+  .main-content {
+    margin-top: 102px;
+  }
+
+  .sec1-text {
+    width: 100%;
+    font-family: sans-serif;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .sec1-heading {
+    font-size: 50px;
+  }
+  .sec1-para {
+    color: rgb(148, 163, 184);
+    font-size: 20px;
+  }
+
+  .sec2-heading {
+    font-size: 25px;
+  }
+  .name-e-msg {
+    font-size: 20px;
+  }
+  .bg-color {
+    font-size: 20px;
+  }
+
+  .btn-submit {
+    font-size: 20px;
+    padding: 15px;
+  }
+  .sec3-heading {
+    font-size: 25px;
+  }
+  .sec3-box1 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+  .sec3-heading {
+    font-size: 25px;
+  }
+  .sec3-para {
+    font-size: 22px;
+  }
+  /* footer start here */
+
+  .f-main {
+    font-size: 24px;
+  }
+  .f-web-icon {
+    width: 130px;
+  }
+  .f-icon {
+    width: 45px;
+    padding-top: 5px;
+  }
+  .Privacy-link:hover {
+    text-decoration: underline;
+  }
+  .ffb {
+    padding: 15px;
+    font-size: 20px;
+  }
+}
+@media (min-width: 1024px) {
+  .navbar {
+    height: 12%;
+    padding: 5px;
+  }
+  .navbar:hover {
+    background-color: rgb(9, 13, 24);
+  }
+  .ul-nav {
+    padding: 10px;
+  }
+  .items {
+    font-size: 22px;
+    padding: 5px;
+    margin: 0;
+  }
+  .a-text {
+    margin: 5px;
+  }
+  .a-text:hover {
+    color: rgb(99, 102, 241);
+  }
+  .main-content {
+    margin-top: 76px;
+  }
+
+  /* sec2 start here */
+
+  .sec1-text {
+    width: 100%;
+    padding-top: 90px;
+    padding-bottom: 90px;
+  }
+  .sec1-heading {
+    font-size: 40px;
+  }
+  .sec1-para {
+    font-size: 18px;
+  }
+  .sec2-heading {
+    font-size: 24px;
+  }
+  .name-e-msg {
+    font-size: 18px;
+  }
+  .bg-color {
+    font-size: 16px;
+  }
+  .btn-submit {
+    padding: 10px;
+    font-size: 16px;
+  }
+
+  .desktop {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+  }
+  .sec2 {
+    width: 55%;
+  }
+  .desktop-r {
+    width: 28%;
+  }
+  .sec3 {
+  }
+  .sec3-heading {
+    font-size: 18px;
+  }
+  .sec3-para {
+    font-size: 16px;
+  }
+
+  /* footer start here */
+
+  .f-main {
+    display: flex;
+    justify-content: space-between;
+  }
+  .f-box1 {
+    width: 30%;
+    font-size: 16px;
+  }
+  .f-web-icon {
+    width: 75px;
+  }
+  .f-icon {
+    width: 30px;
+  }
+  .f-box2 {
+    font-size: 16px;
+  }
+  .f-box3 {
+    font-size: 16px;
+  }
+  .f-sub-eb {
+    display: flex;
+    flex-direction: column;
+  }
+  .f-sub-e {
+    font-size: 15px;
+    padding: 5px;
+    width: 65%;
+  }
+  .f-sub-b {
+    font-size: 15px;
+    padding: 5px;
+    width: 65%;
+  }
+}
